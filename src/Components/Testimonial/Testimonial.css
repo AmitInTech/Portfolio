@@ -1,0 +1,44 @@
+.profile{
+    width: 5rem;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    overflow: hidden;
+}
+
+.profile img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rating-star{
+    font-size: 1.2rem;
+    color: var(--accent-clr);
+    margin-right: .3rem;
+}
+
+.slick-slider {
+  display: block;
+}
+
+.slick-track {
+  display: flex !important;
+}
+
+.slick-slide {
+  display: flex !important;
+  justify-content: center;
+}
+
+.slick-slide > div {
+  width: 100%;
+}
+
+.card {
+  width: 80%;
+  margin: auto;
+}
+
+.slick-list {
+  overflow: visible;
+}
