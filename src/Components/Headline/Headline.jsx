@@ -9,18 +9,6 @@ const Headline = () => {
             <div className='container'>
                 <h5>Web Design</h5> 
                 <FaAsterisk  className='star'/>
-                <h5></h5> 
-                <FaAsterisk className='star'/>
-                <h5>Performance Optimization</h5> 
-                <FaAsterisk className='star'/>
-                <h5>UI/UX Design</h5> 
-               <FaAsterisk className='star'/>
-            </div>
-             <div className='container'>
-                <h5>Web Design</h5> 
-                <FaAsterisk  className='star'/>
-                <h5>Performance Optimization</h5> 
-                <FaAsterisk className='star'/>
                 <h5>Responsive Design</h5> 
                 <FaAsterisk className='star'/>
                 <h5>UI/UX Design</h5> 
@@ -29,8 +17,14 @@ const Headline = () => {
              <div className='container'>
                 <h5>Web Design</h5> 
                 <FaAsterisk  className='star'/>
-                <h5>Performance Optimization</h5> 
+                <h5>Responsive Design</h5> 
                 <FaAsterisk className='star'/>
+                <h5>UI/UX Design</h5> 
+               <FaAsterisk className='star'/>
+            </div>
+             <div className='container'>
+                <h5>Web Design</h5> 
+                <FaAsterisk  className='star'/>
                 <h5>Responsive Design</h5> 
                 <FaAsterisk className='star'/>
                 <h5>UI/UX Design</h5> 

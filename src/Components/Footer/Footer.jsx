@@ -54,7 +54,7 @@ const Footer = () => {
                     <a href="#" className="link"> +91 8368625716</a>
                 </li>
                  <li className='mt-2'>
-                    <a href="#" className="link">www.example.com</a>
+                    <a href="#" className="link">https://github.com/AmitInTech</a>
                 </li>
                  <li className='mt-2'>
                     <a href="#" className="link">Kumarsinghthakur328@gmail.com</a>
